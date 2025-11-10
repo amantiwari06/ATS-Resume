@@ -1,0 +1,17 @@
+.thankyou-page {
+  margin-top: 100px;
+  text-align: center;
+  padding: 100px 20px;
+}
+.thankyou-page button {
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #ff9800;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+.thankyou-page button:hover {
+  background: #e67e22;
+}

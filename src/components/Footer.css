@@ -1,0 +1,17 @@
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.social-icons svg:hover {
+  color: #ff9800;
+  cursor: pointer;
+}

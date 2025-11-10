@@ -1,0 +1,26 @@
+.templates-page {
+  margin-top: 100px;
+  text-align: center;
+  padding: 50px 20px;
+}
+.template-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.template-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.template-card:hover {
+  transform: scale(1.05);
+}
+.template-card img {
+  width: 200px;
+  height: 250px;
+}

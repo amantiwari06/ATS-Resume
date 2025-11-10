@@ -1,0 +1,15 @@
+.about-section {
+  padding: 80px 30px;
+  background: #ecf0f1;
+  text-align: center;
+}
+.about-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.about-section p {
+  max-width: 900px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.6;
+}
